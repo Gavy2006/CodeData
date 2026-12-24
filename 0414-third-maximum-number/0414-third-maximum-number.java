@@ -1,23 +1,32 @@
 class Solution {
     public int thirdMax(int[] nums) {
 
-        PriorityQueue<Integer> qu = new PriorityQueue<>();
+        long first = Long.MIN_VALUE;
+        long second = Long.MIN_VALUE;
+        long third = Long.MIN_VALUE;
 
-        for (int no : nums) {
+        for (int i = 0; i < nums.length; i++) {
 
-            if (!qu.contains(no)) {
-                qu.add(no);
+            int no = nums[i];
 
-                if (qu.size() > 3) {
-                    qu.poll();
-                }
+            if (no == first || no == second || no == third) {
+                continue;
+            }
+
+            if (no > first) {
+                third = second;
+                second = first;
+                first = no;
+            }
+            else if (no > second) {
+                third = second;
+                second = no;
+            }
+            else if (no > third) {
+                third = no;
             }
         }
 
-        if (qu.size() < 3) {
-            return Collections.max(qu);
-        }
-
-        return qu.peek();
+        return (int) (third == Long.MIN_VALUE ? first : third);
     }
 }
