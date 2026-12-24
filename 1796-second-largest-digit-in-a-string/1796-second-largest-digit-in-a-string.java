@@ -1,30 +1,28 @@
 class Solution {
     public int secondHighest(String s) {
         
-        int firstmax = Integer.MIN_VALUE  ;
-        int secondmax = Integer.MIN_VALUE ;
+        int first = Integer.MIN_VALUE ;
+        int second = Integer.MIN_VALUE ;
 
         for(int i = 0 ; i<s.length() ; i++){
 
-             
-            char ch = s.charAt(i) ;
+              char ch = s.charAt(i) ;
 
-if(Character.isDigit(ch)){
+              if(Character.isDigit(ch)){
 
-    int no = ch - '0' ; 
+                int no = ch -'0' ;
 
-            if(no > firstmax){
-                secondmax = firstmax ;
-                firstmax = no ;
-            }
-            
-            else if (no < firstmax && no > secondmax) {
-    secondmax = no;
-}
-            }
+                if(no > first){
+                    second = first ;
+                    first = no ;
+                }
+
+                else if(no < first && no > second){
+                    second = no ;
+                }
+              }
         }
 
-
-        return secondmax == Integer.MIN_VALUE ? -1 : secondmax ;
+             return second == first || second == Integer.MIN_VALUE ? -1 : second ;
     }
 }
