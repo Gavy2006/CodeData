@@ -1,34 +1,34 @@
 public class Solution {
     public ListNode detectCycle(ListNode head) {
+        
+        boolean exist = false ;
+        ListNode slow = head ;
+        ListNode fast = head ;
 
-        ListNode head1 = head;
-        ListNode fast = head;
-        ListNode slow = head;
-        boolean exist = false;
+        while(fast != null && fast.next != null){
 
-        while (fast != null && fast.next != null) {
+            slow = slow.next ;
+            fast = fast.next.next ;
 
-            slow = slow.next;
-            fast = fast.next.next;
-
-            if (slow == fast) {
-                exist = true;
+            if(slow == fast){
+                exist = true ;
                 break ;
             }
         }
 
-        if (!exist)
-            return null;
+       
+       if(exist){
 
-        else {
+       fast = head ;
 
-            while (head1 != fast) {
-                head1 = head1.next;
-                fast = fast.next;
-            }
-
+        while(fast != slow){
+           
+           fast = fast.next ;
+           slow = slow.next ;
         }
 
-        return head1 ;
+        return fast ;
+       }
+        return null ;
     }
 }
