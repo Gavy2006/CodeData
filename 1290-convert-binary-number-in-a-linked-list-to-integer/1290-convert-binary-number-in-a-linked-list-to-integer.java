@@ -24,14 +24,7 @@ class Solution {
         double no = 0;
 
         for (int i = 0; i < list.size(); i++) {
-
-            if (list.get(i) == 0) {
-                continue;
-            }
-
-            else {
-                no += Math.pow(2, len - i - 1);
-            }
+           no += list.get(i) * Math.pow(2, len - i - 1);
         }
 
         return (int) no;
