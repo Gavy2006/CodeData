@@ -356,6 +356,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0021-merge-two-sorted-lists](https://github.com/Gavy2006/CodeData/tree/master/0021-merge-two-sorted-lists) |
 | [0141-linked-list-cycle](https://github.com/Gavy2006/CodeData/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Gavy2006/CodeData/tree/master/0142-linked-list-cycle-ii) |
+| [0203-remove-linked-list-elements](https://github.com/Gavy2006/CodeData/tree/master/0203-remove-linked-list-elements) |
 | [0237-delete-node-in-a-linked-list](https://github.com/Gavy2006/CodeData/tree/master/0237-delete-node-in-a-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Gavy2006/CodeData/tree/master/0876-middle-of-the-linked-list) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Gavy2006/CodeData/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
@@ -364,6 +365,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/Gavy2006/CodeData/tree/master/0021-merge-two-sorted-lists) |
 | [0050-powx-n](https://github.com/Gavy2006/CodeData/tree/master/0050-powx-n) |
+| [0203-remove-linked-list-elements](https://github.com/Gavy2006/CodeData/tree/master/0203-remove-linked-list-elements) |
 | [0509-fibonacci-number](https://github.com/Gavy2006/CodeData/tree/master/0509-fibonacci-number) |
 | [0779-k-th-symbol-in-grammar](https://github.com/Gavy2006/CodeData/tree/master/0779-k-th-symbol-in-grammar) |
 ## Floyd's Cycle Finding Algorithm
