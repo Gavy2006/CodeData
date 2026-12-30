@@ -1,31 +1,25 @@
 class Solution {
     public List<List<Integer>> subsets(int[] nums) {
+        
+        List<List<Integer>> listb  = new ArrayList<>() ;
+        List<Integer> list = new ArrayList<>() ;
 
-List<List<Integer>> ans = new ArrayList<>();
-List<Integer> list = new ArrayList<>();
-
-        return mycode(ans, list, nums, 0);
+        return mycode(nums , 0 ,listb , list);
     }
 
-    public static List<List<Integer>> mycode(List<List<Integer>> list, List<Integer> list1, int[] nums, int index) {
-
-        if (index == nums.length) {
+    public static List<List<Integer>> mycode(int[] nums , int n , List<List<Integer>> listb , List<Integer> list){
          
-         list.add(new ArrayList<>(list1)) ;
+         if(n == nums.length){
+            listb.add(new ArrayList<>(list)) ;
+            return listb ;
+         }
 
-         return list ;
-        }
+         mycode(nums , n+1 , listb ,list) ;
+         list.add(nums[n]) ;
+         mycode(nums , n+1 , listb ,list) ;
+         list.remove(list.size() - 1);
 
-        list1.add(nums[index]);
+       return listb;
 
-        mycode(list, list1, nums, index + 1);
-              
-
-        list1.remove(list1.size() -1) ;
-
-        mycode(list, list1, nums, index+1);
-
-
-       return list ;
     }
 }
